@@ -1,0 +1,125 @@
+body {
+  background-color: var(--bg-body);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: start;
+  height: 100%;
+  color: var(--color-text);
+  font-family: "Outifit", sans-serif;
+}
+
+.container {
+  background-color: var(--bg-main-card);
+  max-width: 700px;
+  padding: 40px;
+  margin: 120px;
+  border-radius: 20px;
+}
+.omelete {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.title {
+  color: var(--color-title);
+  font-family: "Young Serif", sans-serif;
+  padding: 20px 0;
+}
+.subtitle {
+  color: var(--color-subtitle);
+  font-weight: 500;
+  font-family: "Young Serif", sans-serif;
+  padding: 20px 0;
+}
+
+.preparation-subtitle {
+  font-family: "Outift", sans-serif;
+  color: var(--color-highlight);
+  padding-bottom: 15px;
+  font-size: 16px;
+}
+
+.preparation-topic {
+  background-color: var(--bg-highlight);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.instructions-line {
+  border-style: solid none;
+  border-width: 1px;
+  border-color: var(--color-border);
+  padding-bottom: 20px;
+}
+
+ul li {
+  margin: 0 18px;
+  padding: 0 20px;
+  list-style-type: square;
+}
+ol li {
+  margin: 0 18px;
+  padding: 0 20px;
+}
+
+ol ::marker,
+ul ::marker {
+  color: var(--color-subtitle);
+  font-weight: 600;
+}
+
+hr {
+  border: 1px solid var(--color-border);
+}
+
+.description {
+  font-family: "Outift", sans-serif;
+  line-height: 1.8;
+}
+
+.nutrition-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.results {
+  font-weight: 600;
+  color: var(--color-subtitle);
+}
+
+.nutrient-name {
+  flex-basis: 100px;
+}
+
+.nutrition-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  margin: 0 33px;
+}
+
+@media (max-width: 425px) {
+  .container {
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .content {
+    margin: 0 15px;
+    padding: 0 15px;
+  }
+
+  .omelete {
+    border-radius: 0;
+  }
+
+  .paragraph {
+    padding-bottom: 30px;
+    line-height: 1.5;
+  }
+}
